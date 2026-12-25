@@ -2,11 +2,11 @@
 
 > Ranked comparison of the best AI website builders for marketing sites, SaaS landing pages, and full-stack web apps.
 
-Last verified: **2026-12-02** · Live interactive directory & full tool specs: **[Best AI Website Builders on ToolifyNav](https://toolifynav.com/collection/best-ai-website-builders)**
+Last verified: **2026-12-25** · Live interactive directory & full tool specs: **[Best AI Website Builders on ToolifyNav](https://toolifynav.com/collection/best-ai-website-builders)**
 
 ## Quick Answer
 
-The best AI website builder for marketing sites is Framer (free starter, paid from $5–$15/mo); for prompt-to-app SaaS builds, Lovable and v0 lead; for agency wireframing into Webflow or Figma, Relume is the top pick.
+The best AI website builder for marketing sites is Framer (free starter, paid from $10/mo yearly or $15 monthly); for prompt-to-app SaaS builds, Lovable and v0 lead; for agency wireframing into Webflow or Figma, Relume is the top pick.
 
 ## Selection Criteria
 
@@ -16,7 +16,7 @@ We evaluated 9 live AI website and UI builders by code ownership, hosting conven
 
 | Rank | Tool | Pricing | Best For | Score | Links |
 | --- | --- | --- | --- | --- | --- |
-| 1 | **Framer** | Free plan covers prototypes on a Framer subdomain; custom domains and publishing need a paid site plan. Mini $5/site/mo, Basic $10/site/mo ($8 yearly), Site Pro $20/site/mo ($16 yearly), Studio $30/mo ($25 yearly), Scale $100/mo ($83 yearly); Enterprise custom. Official prices checked 2026-12-13 on framer.com/pricing. | Marketing sites owned by design, Landing pages that must ship without a sprint | Reviewed | [Official Site](https://www.framer.com) · [Full Breakdown](https://toolifynav.com/item/framer) |
+| 1 | **Framer** | Free (Framer subdomain, 500 AI credits/mo); Basic $15/mo ($10/mo billed yearly); Pro $45/mo ($30/mo billed yearly); Enterprise custom; additional editors $20/editor/mo — checked framer.com/pricing. | Marketing sites owned by design, Landing pages that must ship without a sprint | Reviewed | [Official Site](https://www.framer.com) · [Full Breakdown](https://toolifynav.com/item/framer) |
 | 2 | **Lovable** | Free plan: 30 credits/month (5 credits/day). Pro $25/mo with 100 credits; Business $50/mo with 100 credits and team features; Enterprise custom. Official prices checked 2026-12-13 on lovable.dev/pricing. | Founders testing a product shell, Clickable momentum before a hire | Reviewed | [Official Site](https://lovable.dev) · [Full Breakdown](https://toolifynav.com/item/lovable) |
 | 3 | **v0** | Free / paid Vercel-adjacent usage | React/Tailwind UI exploration, Teams already near Vercel | Reviewed | [Official Site](https://v0.dev) · [Full Breakdown](https://toolifynav.com/item/v0) |
 | 4 | **Bolt.new** | Freemium with paid usage tiers | Investor and hackathon demos, Browser-native app generation | Reviewed | [Official Site](https://bolt.new) · [Full Breakdown](https://toolifynav.com/item/bolt-new) |
@@ -32,7 +32,7 @@ We evaluated 9 live AI website and UI builders by code ownership, hosting conven
 
 Best for polished marketing sites and SaaS landing pages with AI layout generation, CMS, and responsive breakpoints.
 
-- **Pricing:** Free plan covers prototypes on a Framer subdomain; custom domains and publishing need a paid site plan. Mini $5/site/mo, Basic $10/site/mo ($8 yearly), Site Pro $20/site/mo ($16 yearly), Studio $30/mo ($25 yearly), Scale $100/mo ($83 yearly); Enterprise custom. Official prices checked 2026-12-13 on framer.com/pricing.
+- **Pricing:** Free (Framer subdomain, 500 AI credits/mo); Basic $15/mo ($10/mo billed yearly); Pro $45/mo ($30/mo billed yearly); Enterprise custom; additional editors $20/editor/mo — checked framer.com/pricing.
 - **ToolifyNav Review & Alternatives:** https://toolifynav.com/item/framer
 - **Official Website:** https://www.framer.com
 
